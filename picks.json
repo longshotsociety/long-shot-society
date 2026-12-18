@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated": "2026-12-18T19:04:43+00:00",
+ "updated": "2026-12-18T20:16:31+00:00",
  "picks": [
   {
    "horse": "Grenadier Jed",
@@ -167,14 +167,14 @@
    "horse": "Bosom Pals",
    "course": "Newcastle",
    "off": "2026-12-18T19:00:00+00:00",
-   "price": 26.0,
+   "price": 29.0,
    "status": "runner"
   },
   {
    "horse": "Dawn Flame",
    "course": "Newcastle",
    "off": "2026-12-18T19:00:00+00:00",
-   "price": 7.0,
+   "price": 5.5,
    "status": "runner"
   }
  ]
