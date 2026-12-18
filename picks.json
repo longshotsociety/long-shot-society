@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated": "2026-12-18T18:28:15+00:00",
+ "updated": "2026-12-18T19:04:43+00:00",
  "picks": [
   {
    "horse": "Grenadier Jed",
@@ -153,14 +153,14 @@
    "horse": "Marasi Bay",
    "course": "Dundalk",
    "off": "2026-12-18T18:20:00+00:00",
-   "price": 34.0,
+   "price": 21.0,
    "status": "runner"
   },
   {
    "horse": "Poker",
    "course": "Dundalk",
    "off": "2026-12-18T18:20:00+00:00",
-   "price": 4.0,
+   "price": 9.0,
    "status": "runner"
   },
   {
