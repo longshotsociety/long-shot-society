@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated": "2026-12-20T12:42:40+00:00",
+ "updated": "2026-12-20T18:40:33+00:00",
  "picks": [
   {
    "horse": "De Songbird",
@@ -13,14 +13,14 @@
    "horse": "Major Looktwice",
    "course": "Lingfield",
    "off": "2026-12-20T12:33:00+00:00",
-   "price": 13.0,
+   "price": 26.0,
    "status": "runner"
   },
   {
    "horse": "Rogue Encore",
    "course": "Lingfield",
    "off": "2026-12-20T15:03:00+00:00",
-   "price": 13.0,
+   "price": 29.0,
    "status": "runner"
   }
  ]
