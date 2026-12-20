@@ -1,54 +1,26 @@
 {
- "date": "2026-12-19",
- "updated": "2026-12-19T23:16:07+00:00",
+ "date": "2026-12-20",
+ "updated": "2026-12-20T12:42:40+00:00",
  "picks": [
   {
-   "horse": "Lairig Mor",
-   "course": "Hereford",
-   "off": "2026-12-19T11:50:00+00:00",
-   "price": 17.0,
+   "horse": "De Songbird",
+   "course": "Lingfield",
+   "off": "2026-12-20T11:33:00+00:00",
+   "price": 13.0,
    "status": "runner"
   },
   {
-   "horse": "Forthill",
-   "course": "Thurles",
-   "off": "2026-12-19T13:52:00+00:00",
-   "price": 23.0,
+   "horse": "Major Looktwice",
+   "course": "Lingfield",
+   "off": "2026-12-20T12:33:00+00:00",
+   "price": 13.0,
    "status": "runner"
   },
   {
-   "horse": "Now Where Or When",
-   "course": "Hereford",
-   "off": "2026-12-19T14:33:00+00:00",
-   "price": 29.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Boo Radley",
-   "course": "Thurles",
-   "off": "2026-12-19T15:00:00+00:00",
-   "price": 51.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Molly Des Bruyeres",
-   "course": "Thurles",
-   "off": "2026-12-19T15:35:00+00:00",
-   "price": 12.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Ballsgrove Boy",
-   "course": "Wolverhampton",
-   "off": "2026-12-19T17:30:00+00:00",
-   "price": 23.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Ay Gee Ell",
-   "course": "Newcastle",
-   "off": "2026-12-19T18:45:00+00:00",
-   "price": 15.0,
+   "horse": "Rogue Encore",
+   "course": "Lingfield",
+   "off": "2026-12-20T15:03:00+00:00",
+   "price": 13.0,
    "status": "runner"
   }
  ]
