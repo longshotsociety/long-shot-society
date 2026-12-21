@@ -1,61 +1,61 @@
 {
  "date": "2026-12-21",
- "updated": "2026-12-21T11:39:00+00:00",
+ "updated": "2026-12-21T15:50:02+00:00",
  "picks": [
   {
    "horse": "Neptunes Staircase",
    "course": "Musselburgh",
    "off": "2026-12-21T12:10:00+00:00",
-   "price": 7.0,
+   "price": 4.0,
    "status": "runner"
   },
   {
    "horse": "Aristobulus",
    "course": "Huntingdon",
    "off": "2026-12-21T12:20:00+00:00",
-   "price": 51.0,
+   "price": 67.0,
    "status": "runner"
   },
   {
    "horse": "Downtown Nashville",
    "course": "Musselburgh",
    "off": "2026-12-21T12:40:00+00:00",
-   "price": 21.0,
+   "price": 51.0,
    "status": "runner"
   },
   {
    "horse": "Silent Temptation",
    "course": "Huntingdon",
    "off": "2026-12-21T12:50:00+00:00",
-   "price": 8.5,
+   "price": 6.5,
    "status": "runner"
   },
   {
    "horse": "Raffles Hermes",
    "course": "Taunton",
    "off": "2026-12-21T13:00:00+00:00",
-   "price": 13.0,
+   "price": 15.0,
    "status": "runner"
   },
   {
    "horse": "Dissident",
    "course": "Taunton",
    "off": "2026-12-21T14:00:00+00:00",
-   "price": 21.0,
+   "price": 34.0,
    "status": "runner"
   },
   {
    "horse": "Wendrock",
    "course": "Musselburgh",
    "off": "2026-12-21T14:40:00+00:00",
-   "price": 9.0,
+   "price": 21.0,
    "status": "runner"
   },
   {
    "horse": "Magic Feld",
    "course": "Musselburgh",
    "off": "2026-12-21T15:10:00+00:00",
-   "price": 5.0,
+   "price": 3.75,
    "status": "runner"
   },
   {
