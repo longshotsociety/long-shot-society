@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated": "2026-12-22T14:26:38+00:00",
+ "updated": "2026-12-22T21:38:43+00:00",
  "picks": [
   {
    "horse": "Dairylane Daisy",
@@ -20,28 +20,28 @@
    "horse": "Lucky Rose",
    "course": "Lingfield",
    "off": "2026-12-22T15:30:00+00:00",
-   "price": 11.0,
+   "price": 41.0,
    "status": "runner"
   },
   {
    "horse": "Mt Rushmore",
    "course": "Wolverhampton",
    "off": "2026-12-22T16:30:00+00:00",
-   "price": 34.0,
+   "price": 101.0,
    "status": "runner"
   },
   {
    "horse": "Surgeon Commander",
    "course": "Wolverhampton",
    "off": "2026-12-22T18:30:00+00:00",
-   "price": 26.0,
+   "price": 34.0,
    "status": "runner"
   },
   {
    "horse": "Archer Royal",
    "course": "Wolverhampton",
    "off": "2026-12-22T19:00:00+00:00",
-   "price": 8.0,
+   "price": 9.5,
    "status": "runner"
   },
   {
