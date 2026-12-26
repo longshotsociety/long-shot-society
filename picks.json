@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated": "2026-12-26T13:32:56+00:00",
+ "updated": "2026-12-26T19:01:51+00:00",
  "picks": [
   {
    "horse": "Prometeo",
@@ -83,84 +83,84 @@
    "horse": "Hidden Fortune",
    "course": "Down Royal",
    "off": "2026-12-26T13:23:00+00:00",
-   "price": 13.0,
+   "price": 21.0,
    "status": "runner"
   },
   {
    "horse": "Timmy Tuesday",
    "course": "Down Royal",
    "off": "2026-12-26T13:23:00+00:00",
-   "price": 34.0,
+   "price": 29.0,
    "status": "runner"
   },
   {
    "horse": "Bobby Bennu",
    "course": "Wolverhampton",
    "off": "2026-12-26T13:50:00+00:00",
-   "price": 5.0,
+   "price": 3.25,
    "status": "runner"
   },
   {
    "horse": "Maximized",
    "course": "Wolverhampton",
    "off": "2026-12-26T13:50:00+00:00",
-   "price": 8.5,
+   "price": 11.0,
    "status": "runner"
   },
   {
    "horse": "Laska Du Breuil",
    "course": "Down Royal",
    "off": "2026-12-26T13:58:00+00:00",
-   "price": 17.0,
+   "price": 21.0,
    "status": "runner"
   },
   {
    "horse": "Palace Boy",
    "course": "Down Royal",
    "off": "2026-12-26T13:58:00+00:00",
-   "price": 67.0,
+   "price": 34.0,
    "status": "runner"
   },
   {
    "horse": "Ghostwriter",
    "course": "Lingfield",
    "off": "2026-12-26T14:00:00+00:00",
-   "price": 7.5,
+   "price": 9.0,
    "status": "runner"
   },
   {
    "horse": "Magic Tricks",
    "course": "Down Royal",
    "off": "2026-12-26T14:33:00+00:00",
-   "price": 34.0,
+   "price": 51.0,
    "status": "runner"
   },
   {
    "horse": "Moonshine Man",
    "course": "Wetherby",
    "off": "2026-12-26T14:45:00+00:00",
-   "price": 11.0,
+   "price": 6.0,
    "status": "runner"
   },
   {
    "horse": "Yumuri",
    "course": "Wolverhampton",
    "off": "2026-12-26T14:59:00+00:00",
-   "price": 7.5,
+   "price": 3.75,
    "status": "runner"
   },
   {
    "horse": "Made U Look",
    "course": "Limerick",
    "off": "2026-12-26T15:20:00+00:00",
-   "price": 34.0,
+   "price": 51.0,
    "status": "runner"
   },
   {
    "horse": "Murphy D'oudairies",
    "course": "Fontwell",
    "off": "2026-12-26T15:22:00+00:00",
-   "price": 67.0,
+   "price": 81.0,
    "status": "runner"
   }
  ]
