@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated": "2026-12-27T13:42:31+00:00",
+ "updated": "2026-12-27T19:03:00+00:00",
  "picks": [
   {
    "horse": "Cal Ok",
@@ -90,56 +90,56 @@
    "horse": "Lunar Majesty",
    "course": "Hereford",
    "off": "2026-12-27T14:05:00+00:00",
-   "price": 13.0,
+   "price": 9.0,
    "status": "runner"
   },
   {
    "horse": "Ishan",
    "course": "Limerick",
    "off": "2026-12-27T14:12:00+00:00",
-   "price": 34.0,
+   "price": 4.33,
    "status": "runner"
   },
   {
    "horse": "Yokkell",
    "course": "Leopardstown",
    "off": "2026-12-27T14:35:00+00:00",
-   "price": 17.0,
+   "price": 126.0,
    "status": "runner"
   },
   {
    "horse": "Sonification",
    "course": "Hereford",
    "off": "2026-12-27T15:15:00+00:00",
-   "price": 26.0,
+   "price": 201.0,
    "status": "runner"
   },
   {
    "horse": "Kai Lung",
    "course": "Wolverhampton",
    "off": "2026-12-27T16:12:00+00:00",
-   "price": 15.0,
+   "price": 41.0,
    "status": "runner"
   },
   {
    "horse": "Ballyshannon Lilly",
    "course": "Wolverhampton",
    "off": "2026-12-27T16:45:00+00:00",
-   "price": 15.0,
+   "price": 67.0,
    "status": "runner"
   },
   {
    "horse": "Kameko Fever",
    "course": "Wolverhampton",
    "off": "2026-12-27T16:45:00+00:00",
-   "price": 21.0,
+   "price": 81.0,
    "status": "runner"
   },
   {
    "horse": "Daonethatgotaway",
    "course": "Wolverhampton",
    "off": "2026-12-27T17:15:00+00:00",
-   "price": 17.0,
+   "price": 81.0,
    "status": "runner"
   }
  ]
