@@ -705,78 +705,95 @@ Date,Time,Course,Horse,Position,Betfair SP,Result,Units,Running total
 2026-12-19,11:50,Hereford,Lairig Mor,4th/14,20.33,Lost,-1.00,131.74
 2026-12-19,13:32,Hereford,Sonification,NR,,Void,0.00,131.74
 2026-12-19,13:52,Thurles,Forthill,8th/16,53.40,Lost,-1.00,130.74
-2026-12-19,14:27,Thurles,Beacon Storm,,,Void,0.00,130.74
-2026-12-19,14:33,Hereford,Now Where Or When,,38.00,Lost,-1.00,129.74
-2026-12-19,15:00,Thurles,Boo Radley,,100.00,No Bet,0.00,129.74
-2026-12-19,15:35,Thurles,Molly Des Bruyeres,,13.78,Lost,-1.00,128.74
-2026-12-19,17:30,Wolverhampton,Ballsgrove Boy,,30.38,Lost,-1.00,127.74
-2026-12-19,18:45,Newcastle,Ay Gee Ell,,16.45,Lost,-1.00,126.74
-2026-12-20,11:33,Lingfield,De Songbird,,18.50,Lost,-1.00,125.74
-2026-12-20,12:33,Lingfield,Major Looktwice,,44.00,Lost,-1.00,124.74
-2026-12-20,15:03,Lingfield,Rogue Encore,,38.00,Lost,-1.00,123.74
-2026-12-21,12:10,Musselburgh,Neptunes Staircase,,4.89,No Bet,0.00,123.74
-2026-12-21,12:20,Huntingdon,Aristobulus,,130.00,No Bet,0.00,123.74
-2026-12-21,12:40,Musselburgh,Downtown Nashville,,75.00,No Bet,0.00,123.74
-2026-12-21,12:50,Huntingdon,Silent Temptation,,7.00,Lost,-1.00,122.74
-2026-12-21,13:00,Taunton,Raffles Hermes,,20.00,Lost,-1.00,121.74
-2026-12-21,14:00,Taunton,Dissident,,60.00,Lost,-1.00,120.74
-2026-12-21,14:40,Musselburgh,Wendrock,,26.00,Lost,-1.00,119.74
-2026-12-21,15:10,Musselburgh,Magic Feld,,4.02,No Bet,0.00,119.74
-2026-12-21,17:00,Wolverhampton,Decem Starr,,7.11,Lost,-1.00,118.74
-2026-12-21,17:30,Wolverhampton,Black Cuillin,,3.05,No Bet,0.00,118.74
+2026-12-19,14:27,Thurles,Beacon Storm,NR,,Void,0.00,130.74
+2026-12-19,14:33,Hereford,Now Where Or When,PU/5,38.00,Lost,-1.00,129.74
+2026-12-19,15:00,Thurles,Boo Radley,6th/10,100.00,No Bet,0.00,129.74
+2026-12-19,15:35,Thurles,Molly Des Bruyeres,11th/12,13.78,Lost,-1.00,128.74
+2026-12-19,17:30,Wolverhampton,Ballsgrove Boy,9th/10,30.38,Lost,-1.00,127.74
+2026-12-19,18:45,Newcastle,Ay Gee Ell,4th/11,16.45,Lost,-1.00,126.74
+2026-12-20,11:33,Lingfield,De Songbird,6th/8,18.50,Lost,-1.00,125.74
+2026-12-20,12:33,Lingfield,Major Looktwice,6th/9,44.00,Lost,-1.00,124.74
+2026-12-20,15:03,Lingfield,Rogue Encore,7th/7,38.00,Lost,-1.00,123.74
+2026-12-21,12:10,Musselburgh,Neptunes Staircase,2nd/10,4.89,No Bet,0.00,123.74
+2026-12-21,12:20,Huntingdon,Aristobulus,PU/8,130.00,No Bet,0.00,123.74
+2026-12-21,12:40,Musselburgh,Downtown Nashville,4th/9,75.00,No Bet,0.00,123.74
+2026-12-21,12:50,Huntingdon,Silent Temptation,14th/14,7.00,Lost,-1.00,122.74
+2026-12-21,13:00,Taunton,Raffles Hermes,9th/10,20.00,Lost,-1.00,121.74
+2026-12-21,14:00,Taunton,Dissident,PU/13,60.00,Lost,-1.00,120.74
+2026-12-21,14:40,Musselburgh,Wendrock,3rd/6,26.00,Lost,-1.00,119.74
+2026-12-21,15:10,Musselburgh,Magic Feld,1st/9,4.02,No Bet,0.00,119.74
+2026-12-21,17:00,Wolverhampton,Decem Starr,6th/8,7.11,Lost,-1.00,118.74
+2026-12-21,17:30,Wolverhampton,Black Cuillin,3rd/7,3.05,No Bet,0.00,118.74
 2026-12-21,18:30,Wolverhampton,Sinex,,,Void,0.00,118.74
-2026-12-22,13:30,Lingfield,Dairylane Daisy,,350.00,No Bet,0.00,118.74
-2026-12-22,13:45,Sedgefield,Fedneys Park,,127.70,No Bet,0.00,118.74
-2026-12-22,15:30,Lingfield,Lucky Rose,,47.91,Lost,-1.00,117.74
-2026-12-22,16:30,Wolverhampton,Mt Rushmore,,226.37,No Bet,0.00,117.74
-2026-12-22,18:30,Wolverhampton,Surgeon Commander,,85.00,No Bet,0.00,117.74
-2026-12-22,19:00,Wolverhampton,Archer Royal,,14.86,Won,13.59,131.33
-2026-12-22,20:00,Wolverhampton,Dontwaste A Moment,,56.30,Lost,-1.00,130.33
-2026-12-22,20:00,Wolverhampton,Enjoy The Night,,48.77,Lost,-1.00,129.33
-2026-12-22,20:30,Wolverhampton,Tassarolo,,3.25,No Bet,0.00,129.33
-2026-12-26,11:57,Fontwell,Prometeo,,320.00,No Bet,0.00,129.33
-2026-12-26,12:00,Aintree,Audacious Annie,,146.09,No Bet,0.00,129.33
-2026-12-26,12:05,Leopardstown,Daler,,1000.00,No Bet,0.00,129.33
-2026-12-26,12:25,Limerick,Knightsail,,9.80,Lost,-1.00,128.33
-2026-12-26,12:25,Limerick,Lord Mayor,,403.86,No Bet,0.00,128.33
-2026-12-26,12:25,Limerick,Asterial,,240.00,No Bet,0.00,128.33
-2026-12-26,12:25,Limerick,Emtinan,,,Void,0.00,128.33
-2026-12-26,12:25,Limerick,Extravagant,,160.00,No Bet,0.00,128.33
-2026-12-26,12:25,Limerick,Gaelic Drills,,150.00,No Bet,0.00,128.33
-2026-12-26,12:25,Limerick,Rodeo Blues,,340.00,No Bet,0.00,128.33
-2026-12-26,12:58,Limerick,Obscenity,,95.00,No Bet,0.00,128.33
-2026-12-26,13:07,Fontwell,Ivaldi,,21.74,Lost,-1.00,127.33
-2026-12-26,13:23,Down Royal,Hidden Fortune,,25.00,Lost,-1.00,126.33
-2026-12-26,13:23,Down Royal,Timmy Tuesday,,46.00,Lost,-1.00,125.33
-2026-12-26,13:50,Wolverhampton,Bobby Bennu,,3.40,No Bet,0.00,125.33
-2026-12-26,13:50,Wolverhampton,Maximized,,12.65,Lost,-1.00,124.33
-2026-12-26,13:58,Down Royal,Palace Boy,,64.15,No Bet,0.00,124.33
-2026-12-26,13:58,Down Royal,Laska Du Breuil,,30.00,Lost,-1.00,123.33
-2026-12-26,14:00,Lingfield,Ghostwriter,,9.83,Lost,-1.00,122.33
-2026-12-26,14:33,Down Royal,Magic Tricks,,110.00,No Bet,0.00,122.33
-2026-12-26,14:45,Wetherby,Moonshine Man,,6.60,Lost,-1.00,121.33
-2026-12-26,14:59,Wolverhampton,Yumuri,,4.20,No Bet,0.00,121.33
-2026-12-26,15:20,Limerick,Made U Look,,75.00,No Bet,0.00,121.33
-2026-12-26,15:22,Fontwell,Murphy D'oudairies,,150.00,No Bet,0.00,121.33
-2026-12-27,11:45,Hereford,Kokanee,,22.00,Lost,-1.00,120.33
-2026-12-27,11:45,Hereford,Cal Ok,,368.83,No Bet,0.00,120.33
-2026-12-27,11:45,Hereford,Lucky Vick,,15.50,Lost,-1.00,119.33
-2026-12-27,12:15,Leopardstown,Chapter,,550.00,No Bet,0.00,119.33
-2026-12-27,12:15,Leopardstown,Lunar Stride,,22.07,Lost,-1.00,118.33
-2026-12-27,12:15,Leopardstown,New Radical,,686.04,No Bet,0.00,118.33
-2026-12-27,12:15,Leopardstown,Media Legend,,75.00,No Bet,0.00,118.33
-2026-12-27,12:27,Limerick,Misses Woo,,,Void,0.00,118.33
-2026-12-27,12:35,Kempton,Captain Fox,,27.00,Lost,-1.00,117.33
-2026-12-27,12:50,Leopardstown,Sea Of Sands,,95.00,No Bet,0.00,117.33
-2026-12-27,12:55,Hereford,Atreides,,6.04,Lost,-1.00,116.33
-2026-12-27,13:02,Limerick,Tullyveery Lad,,65.00,No Bet,0.00,116.33
-2026-12-27,13:17,Wetherby,Al's River,,53.18,Lost,-1.00,115.33
-2026-12-27,14:05,Hereford,Lunar Majesty,,9.40,Lost,-1.00,114.33
-2026-12-27,14:12,Limerick,Ishan,,4.89,No Bet,0.00,114.33
-2026-12-27,14:35,Leopardstown,Yokkell,,530.60,No Bet,0.00,114.33
-2026-12-27,15:15,Hereford,Sonification,,890.00,No Bet,0.00,114.33
-2026-12-27,15:42,Leopardstown,Griffaldo,,,Void,0.00,114.33
-2026-12-27,16:12,Wolverhampton,Kai Lung,,49.09,Lost,-1.00,113.33
-2026-12-27,16:45,Wolverhampton,Kameko Fever,,245.48,No Bet,0.00,113.33
-2026-12-27,16:45,Wolverhampton,Ballyshannon Lilly,,206.85,No Bet,0.00,113.33
-2026-12-27,17:15,Wolverhampton,Daonethatgotaway,,175.31,No Bet,0.00,113.33
+2026-12-22,13:30,Lingfield,Dairylane Daisy,7th/10,350.00,No Bet,0.00,118.74
+2026-12-22,13:45,Sedgefield,Fedneys Park,PU/8,127.70,No Bet,0.00,118.74
+2026-12-22,15:30,Lingfield,Lucky Rose,PU/6,47.91,Lost,-1.00,117.74
+2026-12-22,16:30,Wolverhampton,Mt Rushmore,4th/9,226.37,No Bet,0.00,117.74
+2026-12-22,18:30,Wolverhampton,Surgeon Commander,6th/8,85.00,No Bet,0.00,117.74
+2026-12-22,19:00,Wolverhampton,Archer Royal,1st/8,14.86,Won,13.59,131.33
+2026-12-22,20:00,Wolverhampton,Dontwaste A Moment,8th/9,56.30,Lost,-1.00,130.33
+2026-12-22,20:00,Wolverhampton,Enjoy The Night,9th/9,48.77,Lost,-1.00,129.33
+2026-12-22,20:30,Wolverhampton,Tassarolo,1st/9,3.25,No Bet,0.00,129.33
+2026-12-26,11:57,Fontwell,Prometeo,8th/13,320.00,No Bet,0.00,129.33
+2026-12-26,12:00,Aintree,Audacious Annie,PU/8,146.09,No Bet,0.00,129.33
+2026-12-26,12:05,Leopardstown,Daler,14th/20,1000.00,No Bet,0.00,129.33
+2026-12-26,12:25,Limerick,Knightsail,3rd/13,9.80,Lost,-1.00,128.33
+2026-12-26,12:25,Limerick,Lord Mayor,11th/13,403.86,No Bet,0.00,128.33
+2026-12-26,12:25,Limerick,Asterial,6th/13,240.00,No Bet,0.00,128.33
+2026-12-26,12:25,Limerick,Emtinan,NR,,Void,0.00,128.33
+2026-12-26,12:25,Limerick,Extravagant,5th/13,160.00,No Bet,0.00,128.33
+2026-12-26,12:25,Limerick,Gaelic Drills,10th/13,150.00,No Bet,0.00,128.33
+2026-12-26,12:25,Limerick,Rodeo Blues,4th/13,340.00,No Bet,0.00,128.33
+2026-12-26,12:58,Limerick,Obscenity,14th/18,95.00,No Bet,0.00,128.33
+2026-12-26,13:07,Fontwell,Ivaldi,PU/8,21.74,Lost,-1.00,127.33
+2026-12-26,13:23,Down Royal,Hidden Fortune,F/14,25.00,Lost,-1.00,126.33
+2026-12-26,13:23,Down Royal,Timmy Tuesday,PU/14,46.00,Lost,-1.00,125.33
+2026-12-26,13:50,Wolverhampton,Bobby Bennu,2nd/7,3.40,No Bet,0.00,125.33
+2026-12-26,13:50,Wolverhampton,Maximized,4th/7,12.65,Lost,-1.00,124.33
+2026-12-26,13:58,Down Royal,Palace Boy,PU/16,64.15,No Bet,0.00,124.33
+2026-12-26,13:58,Down Royal,Laska Du Breuil,PU/16,30.00,Lost,-1.00,123.33
+2026-12-26,14:00,Lingfield,Ghostwriter,3rd/7,9.83,Lost,-1.00,122.33
+2026-12-26,14:33,Down Royal,Magic Tricks,PU/12,110.00,No Bet,0.00,122.33
+2026-12-26,14:45,Wetherby,Moonshine Man,PU/7,6.60,Lost,-1.00,121.33
+2026-12-26,14:59,Wolverhampton,Yumuri,3rd/5,4.20,No Bet,0.00,121.33
+2026-12-26,15:20,Limerick,Made U Look,6th/13,75.00,No Bet,0.00,121.33
+2026-12-26,15:22,Fontwell,Murphy D'oudairies,PU/8,150.00,No Bet,0.00,121.33
+2026-12-27,11:45,Hereford,Kokanee,PU/14,22.00,Lost,-1.00,120.33
+2026-12-27,11:45,Hereford,Cal Ok,10th/14,368.83,No Bet,0.00,120.33
+2026-12-27,11:45,Hereford,Lucky Vick,2nd/14,15.50,Lost,-1.00,119.33
+2026-12-27,12:15,Leopardstown,Chapter,10th/19,550.00,No Bet,0.00,119.33
+2026-12-27,12:15,Leopardstown,Lunar Stride,8th/19,22.07,Lost,-1.00,118.33
+2026-12-27,12:15,Leopardstown,New Radical,15th/19,686.04,No Bet,0.00,118.33
+2026-12-27,12:15,Leopardstown,Media Legend,5th/19,75.00,No Bet,0.00,118.33
+2026-12-27,12:27,Limerick,Misses Woo,NR,,Void,0.00,118.33
+2026-12-27,12:35,Kempton,Captain Fox,5th/5,27.00,Lost,-1.00,117.33
+2026-12-27,12:50,Leopardstown,Sea Of Sands,5th/5,95.00,No Bet,0.00,117.33
+2026-12-27,12:55,Hereford,Atreides,7th/12,6.04,Lost,-1.00,116.33
+2026-12-27,13:02,Limerick,Tullyveery Lad,PU/11,65.00,No Bet,0.00,116.33
+2026-12-27,13:17,Wetherby,Al's River,7th/9,53.18,Lost,-1.00,115.33
+2026-12-27,14:05,Hereford,Lunar Majesty,PU/7,9.40,Lost,-1.00,114.33
+2026-12-27,14:12,Limerick,Ishan,11th/17,4.89,No Bet,0.00,114.33
+2026-12-27,14:35,Leopardstown,Yokkell,PU/16,530.60,No Bet,0.00,114.33
+2026-12-27,15:15,Hereford,Sonification,PU/15,890.00,No Bet,0.00,114.33
+2026-12-27,15:42,Leopardstown,Griffaldo,NR,,Void,0.00,114.33
+2026-12-27,16:12,Wolverhampton,Kai Lung,5th/9,49.09,Lost,-1.00,113.33
+2026-12-27,16:45,Wolverhampton,Kameko Fever,11th/12,245.48,No Bet,0.00,113.33
+2026-12-27,16:45,Wolverhampton,Ballyshannon Lilly,12th/12,206.85,No Bet,0.00,113.33
+2026-12-27,17:15,Wolverhampton,Daonethatgotaway,8th/11,175.31,No Bet,0.00,113.33
+2026-12-28,11:40,Leopardstown,Rubadub Dubh,,1000.00,No Bet,0.00,113.33
+2026-12-28,12:00,Limerick,Reds And Wolves,,640.00,No Bet,0.00,113.33
+2026-12-28,12:05,Chepstow,Teddy Jones,,230.00,No Bet,0.00,113.33
+2026-12-28,12:15,Leopardstown,Tell Me See,,36.00,Won,34.30,147.63
+2026-12-28,12:15,Leopardstown,Camlin Park,,207.86,No Bet,0.00,147.63
+2026-12-28,12:50,Leopardstown,Le Grand Peinture,,1000.00,No Bet,0.00,147.63
+2026-12-28,13:10,Chepstow,Drumnasoo,,175.91,No Bet,0.00,147.63
+2026-12-28,13:17,Catterick,She's A Goldigger,,460.00,No Bet,0.00,147.63
+2026-12-28,13:17,Catterick,Kissmehoneyhoney,,40.00,Lost,-1.00,146.63
+2026-12-28,13:40,Limerick,Jungle Boogie,,,Void,0.00,146.63
+2026-12-28,13:45,Chepstow,Trojan Fighter,,229.53,No Bet,0.00,146.63
+2026-12-28,14:15,Southwell,Alvin,,83.66,No Bet,0.00,146.63
+2026-12-28,15:05,Catterick,Diamond Jim,,1.98,No Bet,0.00,146.63
+2026-12-28,15:10,Leopardstown,The Gloves Are Off,,82.35,No Bet,0.00,146.63
+2026-12-28,15:15,Leicester,Gambie Tiep,,29.00,Lost,-1.00,145.63
+2026-12-28,16:30,Southwell,Shahik,,259.79,No Bet,0.00,145.63
+2026-12-28,18:00,Southwell,Chasing Gold,,12.29,Lost,-1.00,144.63
