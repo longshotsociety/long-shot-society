@@ -1,5 +1,118 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-28T00:05:07+00:00",
- "picks": []
+ "updated": "2026-12-28T11:38:17+00:00",
+ "picks": [
+  {
+   "horse": "Rubadub Dubh",
+   "course": "Leopardstown",
+   "off": "2026-12-28T11:40:00+00:00",
+   "price": 51.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Reds And Wolves",
+   "course": "Limerick",
+   "off": "2026-12-28T12:00:00+00:00",
+   "price": 17.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Teddy Jones",
+   "course": "Chepstow",
+   "off": "2026-12-28T12:05:00+00:00",
+   "price": 9.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Camlin Park",
+   "course": "Leopardstown",
+   "off": "2026-12-28T12:15:00+00:00",
+   "price": 26.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Tell Me See",
+   "course": "Leopardstown",
+   "off": "2026-12-28T12:15:00+00:00",
+   "price": 17.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Le Grand Peinture",
+   "course": "Leopardstown",
+   "off": "2026-12-28T12:50:00+00:00",
+   "price": 101.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Drumnasoo",
+   "course": "Chepstow",
+   "off": "2026-12-28T13:10:00+00:00",
+   "price": 51.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Kissmehoneyhoney",
+   "course": "Catterick",
+   "off": "2026-12-28T13:17:00+00:00",
+   "price": 5.5,
+   "status": "runner"
+  },
+  {
+   "horse": "She's A Goldigger",
+   "course": "Catterick",
+   "off": "2026-12-28T13:17:00+00:00",
+   "price": 13.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Trojan Fighter",
+   "course": "Chepstow",
+   "off": "2026-12-28T13:45:00+00:00",
+   "price": 34.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Alvin",
+   "course": "Southwell",
+   "off": "2026-12-28T14:15:00+00:00",
+   "price": 5.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Diamond Jim",
+   "course": "Catterick",
+   "off": "2026-12-28T15:05:00+00:00",
+   "price": 11.0,
+   "status": "runner"
+  },
+  {
+   "horse": "The Gloves Are Off",
+   "course": "Leopardstown",
+   "off": "2026-12-28T15:10:00+00:00",
+   "price": 34.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Gambie Tiep",
+   "course": "Leicester",
+   "off": "2026-12-28T15:15:00+00:00",
+   "price": 8.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Shahik",
+   "course": "Southwell",
+   "off": "2026-12-28T16:30:00+00:00",
+   "price": 151.0,
+   "status": "runner"
+  },
+  {
+   "horse": "Chasing Gold",
+   "course": "Southwell",
+   "off": "2026-12-28T18:00:00+00:00",
+   "price": 15.0,
+   "status": "runner"
+  }
+ ]
 }
