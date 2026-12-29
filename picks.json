@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29T15:16:12+00:00",
+ "updated": "2026-12-29T20:25:36+00:00",
  "picks": [
   {
    "horse": "Thetownilovedsowel",
@@ -62,14 +62,14 @@
    "horse": "Green Hope",
    "course": "Newbury",
    "off": "2026-12-29T15:30:00+00:00",
-   "price": 34.0,
+   "price": 81.0,
    "status": "runner"
   },
   {
    "horse": "Whispered Verdict",
    "course": "Limerick",
    "off": "2026-12-29T15:33:00+00:00",
-   "price": 9.0,
+   "price": 13.0,
    "status": "runner"
   },
   {
