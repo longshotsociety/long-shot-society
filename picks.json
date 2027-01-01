@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01T15:12:49+00:00",
+ "updated": "2027-01-01T22:22:11+00:00",
  "picks": [
   {
    "horse": "Snapdance",
@@ -41,14 +41,14 @@
    "horse": "Grange Soldier",
    "course": "Tramore",
    "off": "2027-01-01T15:30:00+00:00",
-   "price": 151.0,
+   "price": 41.0,
    "status": "runner"
   },
   {
    "horse": "Cavallo Bay",
    "course": "Southwell",
    "off": "2027-01-01T15:39:00+00:00",
-   "price": 21.0,
+   "price": 67.0,
    "status": "runner"
   }
  ]
