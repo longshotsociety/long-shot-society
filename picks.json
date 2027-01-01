@@ -1,41 +1,5 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-31T21:58:54+00:00",
- "picks": [
-  {
-   "horse": "The Dancen Kid",
-   "course": "Uttoxeter",
-   "off": "2026-12-31T13:05:00+00:00",
-   "price": 15.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Connecteo",
-   "course": "Punchestown",
-   "off": "2026-12-31T13:31:00+00:00",
-   "price": 101.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Youcansaythatagain",
-   "course": "Punchestown",
-   "off": "2026-12-31T13:31:00+00:00",
-   "price": 51.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Sangiovese",
-   "course": "Uttoxeter",
-   "off": "2026-12-31T13:40:00+00:00",
-   "price": 51.0,
-   "status": "runner"
-  },
-  {
-   "horse": "Gentleman Jacques",
-   "course": "Warwick",
-   "off": "2026-12-31T13:50:00+00:00",
-   "price": 23.0,
-   "status": "runner"
-  }
- ]
+ "date": "2027-01-01",
+ "updated": "2027-01-01T02:53:59+00:00",
+ "picks": []
 }
